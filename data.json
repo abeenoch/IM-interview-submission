@@ -1,0 +1,281 @@
+[
+  {
+    "product_name": "HILLCREST RICE CAKE BARS 5PK/90G Chocolate or Strawberry",
+    "brand": "Hillcrest",
+    "price": 1.99,
+    "price_label": "every day",
+    "unit_price": "$2.21 per 100g",
+    "variants": [
+      "Chocolate",
+      "Strawberry"
+    ],
+    "category": "snacks",
+    "description": null,
+    "id": 1,
+    "image_source": "17 (2).jpg"
+  },
+  {
+    "product_name": "THE CAKE STALL BANANA BREAD 5PK/500G",
+    "brand": "The Cake Stall",
+    "price": 4.49,
+    "price_label": "every day",
+    "unit_price": "90c per 100g",
+    "variants": null,
+    "category": "bakery",
+    "description": "NEW RECIPE",
+    "id": 2,
+    "image_source": "17 (2).jpg"
+  },
+  {
+    "product_name": "EL TORA BLACK BEANS 400G",
+    "brand": "El Tora",
+    "price": 1.29,
+    "price_label": "every day",
+    "unit_price": "$3.23 per kg",
+    "variants": null,
+    "category": "pantry",
+    "description": null,
+    "id": 3,
+    "image_source": "17 (2).jpg"
+  },
+  {
+    "product_name": "BROOKLEA VANILLA CUSTARD POUCH 70G",
+    "brand": "Brooklea",
+    "price": 0.99,
+    "price_label": "every day",
+    "unit_price": "$1.41 per 100g",
+    "variants": null,
+    "category": "dairy",
+    "description": null,
+    "id": 4,
+    "image_source": "17 (2).jpg"
+  },
+  {
+    "product_name": "ORGANIC KOMBUCHA 330ML Ginger & Lemon or Raspberry & Lemon",
+    "brand": "Organic",
+    "price": 2.49,
+    "price_label": "every day",
+    "unit_price": "$7.55 per litre",
+    "variants": [
+      "Ginger & Lemon",
+      "Raspberry & Lemon"
+    ],
+    "category": "beverages",
+    "description": "ORGANIC",
+    "id": 5,
+    "image_source": "17 (2).jpg"
+  },
+  {
+    "product_name": "INTERNATIONAL CUISINE HEALTH & VITALITY LAMB HOT POT 290G",
+    "brand": "International Cuisine Health & Vitality",
+    "price": 2.79,
+    "price_label": "every day",
+    "unit_price": "96c per 100g",
+    "variants": null,
+    "category": "frozen food",
+    "description": null,
+    "id": 6,
+    "image_source": "17 (2).jpg"
+  },
+  {
+    "product_name": "POWER FORCE BRIGHT & CLEAN BATHROOM CLEANING WIPES 100PK",
+    "brand": "Power Force",
+    "price": 3.49,
+    "price_label": "every day",
+    "unit_price": "$3.49 per 100 wipes",
+    "variants": null,
+    "category": "cleaning supplies",
+    "description": "BRIGHT & CLEAN",
+    "id": 7,
+    "image_source": "17 (2).jpg"
+  },
+  {
+    "product_name": "COLGATE TOTAL TOOTHPASTE 80G",
+    "brand": "Colgate",
+    "price": 2.09,
+    "price_label": "every day",
+    "unit_price": "$2.61 per 100g",
+    "variants": null,
+    "category": "personal care",
+    "description": "TOTAL",
+    "id": 8,
+    "image_source": "17 (2).jpg"
+  },
+  {
+    "product_name": "JUST ORGANIC PASSATA 700G",
+    "brand": "Just Organic",
+    "price": 1.99,
+    "price_label": "every day",
+    "unit_price": "28c per 100g",
+    "variants": null,
+    "category": "pantry",
+    "description": "ORGANIC ITALIAN PASSATA",
+    "id": 9,
+    "image_source": "17 (2).jpg"
+  },
+  {
+    "product_name": "West Australian Brussels Sprouts 500g Pack",
+    "brand": "West Australian",
+    "price": 3.49,
+    "price_label": null,
+    "unit_price": "$6.98 per kg",
+    "variants": null,
+    "category": "produce",
+    "description": null,
+    "id": 10,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "West Australian Strawberries 250g Pack",
+    "brand": "West Australian",
+    "price": 2.49,
+    "price_label": null,
+    "unit_price": "$9.96 per kg",
+    "variants": null,
+    "category": "produce",
+    "description": null,
+    "id": 11,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "West Australian Sweet Corn 500g Pack",
+    "brand": "West Australian",
+    "price": 3.99,
+    "price_label": null,
+    "unit_price": "$7.98 per kg",
+    "variants": null,
+    "category": "produce",
+    "description": null,
+    "id": 12,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "Aussie Asparagus",
+    "brand": null,
+    "price": 2.49,
+    "price_label": "on sale 11-17 September",
+    "unit_price": "$2.49 per bunch",
+    "variants": null,
+    "category": "produce",
+    "description": "Fresh, locally grown asparagus is now in store. It is quick to prep and cook, making it a great side to any meal. Try asparagus grilled on the BBQ.",
+    "id": 13,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "Freedom Farms Marinated RSPCA Approved Chicken Breast Steaks 600g",
+    "brand": "Freedom Farms",
+    "price": 7.49,
+    "price_label": "on sale until 24 September",
+    "unit_price": "$12.48 per kg",
+    "variants": null,
+    "category": "meat",
+    "description": null,
+    "id": 14,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "Schnits Free Foods Crumbed Chicken Tenderloins 600g",
+    "brand": "Schnits",
+    "price": 8.49,
+    "price_label": "on sale until 24 September",
+    "unit_price": "$14.15 per kg",
+    "variants": null,
+    "category": "meat",
+    "description": "Shtstyle",
+    "id": 15,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "Ocean King Smoked Salmon 3 x 150g",
+    "brand": "Ocean King",
+    "price": 8.99,
+    "price_label": "on sale until 24 September",
+    "unit_price": "$19.98 per kg",
+    "variants": null,
+    "category": "seafood",
+    "description": "VALUE PACK",
+    "id": 16,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "The Fishmonger Fresh Tasmanian Skin On Salmon Fillets 6pk/720g",
+    "brand": "The Fishmonger",
+    "price": 24.99,
+    "price_label": "on sale until 24 September",
+    "unit_price": "$34.71 per kg",
+    "variants": null,
+    "category": "seafood",
+    "description": null,
+    "id": 17,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "Australian Blueberries 125g Pack",
+    "brand": "Australian",
+    "price": 3.99,
+    "price_label": null,
+    "unit_price": "$31.92 per kg",
+    "variants": null,
+    "category": "produce",
+    "description": null,
+    "id": 18,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "West Australian White Flat Mushrooms 375g Pack",
+    "brand": "West Australian",
+    "price": 4.99,
+    "price_label": null,
+    "unit_price": "$13.31 per kg",
+    "variants": null,
+    "category": "produce",
+    "description": null,
+    "id": 19,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "Arnott's Tim Tam 175g/200g",
+    "brand": "Arnott's",
+    "price": 2.49,
+    "price_label": null,
+    "unit_price": "$14.23 or $12.45 per 100g",
+    "variants": [
+      "Original",
+      "Double Coat"
+    ],
+    "category": "biscuits",
+    "description": null,
+    "id": 20,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "Olio's Camellia Oil or Sunflower Oil Blended with Extra Virgin Olive Oil 1L",
+    "brand": "Olio's",
+    "price": 7.59,
+    "price_label": null,
+    "unit_price": "$7.59 per litre",
+    "variants": [
+      "Camellia Oil",
+      "Sunflower Oil"
+    ],
+    "category": "oils",
+    "description": null,
+    "id": 21,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  },
+  {
+    "product_name": "Coca-Cola Classic or No Sugar 10 x 375ml",
+    "brand": "Coca-Cola",
+    "price": 9.49,
+    "price_label": null,
+    "unit_price": "$2.53 per litre",
+    "variants": [
+      "Classic",
+      "No Sugar"
+    ],
+    "category": "beverages",
+    "description": null,
+    "id": 22,
+    "image_source": "489823414_1218421943619075_7882826582067151919_n (2).jpg"
+  }
+]
